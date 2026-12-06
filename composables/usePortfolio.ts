@@ -54,6 +54,8 @@ export const usePortfolio = () => {
         { title: 'コイン回転のパラドックス シミュレーター', url: 'https://ishi720.github.io/coin-rotation-paradox-simulator/', image: 'coin-rotation-paradox-simulator.png', description: 'コイン回転のパラドックスをシミュレートするサービスです。', techs: ['JavaScript', 'Svelte'] },
         { title: '病院から最寄りの薬局距離', url: 'https://ishi720.github.io/pharmacy-hospital-distance/', image: 'pharmacy-hospital-distance.png', description: '薬局と病院の距離を可視化するサービスです。', techs: ['JavaScript', 'Svelte'] },
         { title: 'ぱたぱたカプセル', url: 'https://ishi720.github.io/tumble-pill/', image: 'tumble-pill.png', description: '球の入ったカプセルがぱたぱた転がる物理シミュレーションです。', techs: ['JavaScript', 'Svelte'] },
+        { title: '座席シミュレーター', url: 'https://ishi720.github.io/seat-simulator/', image: 'seat-simulator.png', description: 'どの席が一番使われるのかを確かめるシミュレーターです。', techs: ['JavaScript'] },
+        { title: '球体のカフェウォール錯視', url: 'https://ishi720.github.io/cafe-wall-sphere/', image: 'cafe-wall-sphere.png', description: 'カフェウォール錯視を球体に貼り付けて表示するサービスです。', techs: ['JavaScript'] },
     ]
 
     const chromeExtensions = [
