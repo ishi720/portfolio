@@ -56,6 +56,7 @@ export const usePortfolio = () => {
         { title: 'ぱたぱたカプセル', url: 'https://ishi720.github.io/tumble-pill/', image: 'tumble-pill.png', description: '球の入ったカプセルがぱたぱた転がる物理シミュレーションです。', techs: ['JavaScript', 'Svelte'] },
         { title: '座席シミュレーター', url: 'https://ishi720.github.io/seat-simulator/', image: 'seat-simulator.png', description: 'どの席が一番使われるのかを確かめるシミュレーターです。', techs: ['JavaScript'] },
         { title: '球体のカフェウォール錯視', url: 'https://ishi720.github.io/cafe-wall-sphere/', image: 'cafe-wall-sphere.png', description: 'カフェウォール錯視を球体に貼り付けて表示するサービスです。', techs: ['JavaScript'] },
+        { title: 'コエドロップ', url: 'https://ishi720.github.io/koedrop/', image: 'koedrop.png', description: '話した言葉が文字になって降ってくる音声認識アプリです。', techs: ['JavaScript', 'Svelte'] },
     ]
 
     const chromeExtensions = [
