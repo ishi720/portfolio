@@ -96,6 +96,18 @@
     "language": "PHP"
   },
   {
+    "name": "cafe-wall-sphere",
+    "url": "https://github.com/ishi720/cafe-wall-sphere",
+    "tags": "javascript",
+    "description": "カフェウォール錯視を球に張り付けただけ",
+    "created_at": "2026-12-06T00:25:41Z",
+    "updated_at": "2026-12-06T00:39:46Z",
+    "commit_count": 2,
+    "size_kb": 7,
+    "stars": 0,
+    "language": "JavaScript"
+  },
+  {
     "name": "ClipboardSample",
     "url": "https://github.com/ishi720/ClipboardSample",
     "tags": [],
@@ -390,8 +402,8 @@
     "description": "GitHubユーザーのリポジトリを分析し、可視化するRスクリプトです。",
     "created_at": "2025-12-15T23:07:29Z",
     "updated_at": "2026-11-09T03:35:34Z",
-    "commit_count": 71,
-    "size_kb": 28836,
+    "commit_count": 72,
+    "size_kb": 30473,
     "stars": 0,
     "language": "R"
   },
@@ -403,7 +415,7 @@
     "created_at": "2018-07-29T04:36:32Z",
     "updated_at": "2026-10-25T09:37:34Z",
     "commit_count": 140,
-    "size_kb": 1270,
+    "size_kb": 1347,
     "stars": 0,
     "language": "JavaScript"
   },
@@ -726,8 +738,8 @@
     "description": "東京の薬局と最寄りの病院・診療所の距離を地図で見るツールです",
     "created_at": "2026-11-22T10:52:02Z",
     "updated_at": "2026-11-23T00:28:06Z",
-    "commit_count": 6,
-    "size_kb": 1262,
+    "commit_count": 7,
+    "size_kb": 1265,
     "stars": 0,
     "language": "TypeScript"
   },
@@ -774,8 +786,8 @@
     "description": "ishi720のポートフォリオ",
     "created_at": "2024-12-14T15:01:00Z",
     "updated_at": "2026-11-27T05:30:06Z",
-    "commit_count": 294,
-    "size_kb": 13744,
+    "commit_count": 307,
+    "size_kb": 14575,
     "stars": 1,
     "language": "TypeScript"
   },
@@ -785,9 +797,9 @@
     "tags": ["qiita", "qiita-cli"],
     "description": "Qiita CLIでQiita記事を保管",
     "created_at": "2024-11-25T12:03:14Z",
-    "updated_at": "2026-10-21T05:47:18Z",
-    "commit_count": 49,
-    "size_kb": 343,
+    "updated_at": "2026-11-30T22:54:41Z",
+    "commit_count": 57,
+    "size_kb": 390,
     "stars": 0,
     "language": ""
   },
@@ -958,6 +970,18 @@
     "size_kb": 3,
     "stars": 0,
     "language": "PowerShell"
+  },
+  {
+    "name": "seat-simulator",
+    "url": "https://github.com/ishi720/seat-simulator",
+    "tags": [],
+    "description": "どの席が一番使われるのかを確かめるシミュレーターです。",
+    "created_at": "2026-12-05T09:29:15Z",
+    "updated_at": "2026-12-05T11:32:05Z",
+    "commit_count": 2,
+    "size_kb": 9,
+    "stars": 0,
+    "language": "JavaScript"
   },
   {
     "name": "ShapeContact",
@@ -1148,6 +1172,18 @@
     "updated_at": "2026-10-25T01:16:37Z",
     "commit_count": 19,
     "size_kb": 22,
+    "stars": 0,
+    "language": "JavaScript"
+  },
+  {
+    "name": "tumble-pill",
+    "url": "https://github.com/ishi720/tumble-pill",
+    "tags": ["rapier2d", "threejs"],
+    "description": "玉の入ったカプセルが転がるだけ",
+    "created_at": "2026-12-01T12:14:13Z",
+    "updated_at": "2026-12-01T22:28:35Z",
+    "commit_count": 1,
+    "size_kb": 21,
     "stars": 0,
     "language": "JavaScript"
   },
