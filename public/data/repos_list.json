@@ -402,8 +402,8 @@
     "description": "GitHubユーザーのリポジトリを分析し、可視化するRスクリプトです。",
     "created_at": "2025-12-15T23:07:29Z",
     "updated_at": "2026-11-09T03:35:34Z",
-    "commit_count": 72,
-    "size_kb": 30473,
+    "commit_count": 73,
+    "size_kb": 31887,
     "stars": 0,
     "language": "R"
   },
@@ -474,7 +474,7 @@
     "description": "HPバー動作のシミュレーターです",
     "created_at": "2026-11-15T02:52:33Z",
     "updated_at": "2026-11-29T13:22:47Z",
-    "commit_count": 2,
+    "commit_count": 3,
     "size_kb": 30,
     "stars": 0,
     "language": "Svelte"
@@ -562,6 +562,18 @@
     "size_kb": 216,
     "stars": 1,
     "language": "JavaScript"
+  },
+  {
+    "name": "koedrop",
+    "url": "https://github.com/ishi720/koedrop",
+    "tags": [],
+    "description": "",
+    "created_at": "2026-12-12T10:11:55Z",
+    "updated_at": "2026-12-13T01:07:58Z",
+    "commit_count": 7,
+    "size_kb": 31,
+    "stars": 0,
+    "language": "Svelte"
   },
   {
     "name": "levenshtein_distance_search",
@@ -786,8 +798,8 @@
     "description": "ishi720のポートフォリオ",
     "created_at": "2024-12-14T15:01:00Z",
     "updated_at": "2026-11-27T05:30:06Z",
-    "commit_count": 307,
-    "size_kb": 14575,
+    "commit_count": 320,
+    "size_kb": 15038,
     "stars": 1,
     "language": "TypeScript"
   },
@@ -798,8 +810,8 @@
     "description": "Qiita CLIでQiita記事を保管",
     "created_at": "2024-11-25T12:03:14Z",
     "updated_at": "2026-11-30T22:54:41Z",
-    "commit_count": 57,
-    "size_kb": 390,
+    "commit_count": 64,
+    "size_kb": 329,
     "stars": 0,
     "language": ""
   },
@@ -894,8 +906,8 @@
     "description": "正規表現チェッカー",
     "created_at": "2023-06-25T10:24:29Z",
     "updated_at": "2026-10-25T00:14:29Z",
-    "commit_count": 55,
-    "size_kb": 246,
+    "commit_count": 57,
+    "size_kb": 299,
     "stars": 0,
     "language": "JavaScript"
   },
@@ -1210,6 +1222,18 @@
     "size_kb": 0,
     "stars": 0,
     "language": "PHP"
+  },
+  {
+    "name": "voice-meter-transcriber",
+    "url": "https://github.com/ishi720/voice-meter-transcriber",
+    "tags": [],
+    "description": "",
+    "created_at": "2026-12-12T10:21:15Z",
+    "updated_at": "2026-12-12T10:27:36Z",
+    "commit_count": 3,
+    "size_kb": 33,
+    "stars": 0,
+    "language": "Svelte"
   },
   {
     "name": "vscode-mirror-text",
